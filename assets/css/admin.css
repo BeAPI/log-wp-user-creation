@@ -1,0 +1,364 @@
+/**
+ * Admin styles for Log WP User Creation plugin
+ *
+ * @package Log_WP_User_Creation
+ * @since 1.0.0
+ */
+
+/* Filters */
+.lwuc-filters {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+.lwuc-filter-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: end;
+}
+
+.lwuc-filter-item {
+    display: flex;
+    flex-direction: column;
+    min-width: 150px;
+}
+
+.lwuc-filter-item label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #1d2327;
+}
+
+.lwuc-filter-item input,
+.lwuc-filter-item select {
+    padding: 6px 8px;
+    border: 1px solid #8c8f94;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+.lwuc-filter-item input:focus,
+.lwuc-filter-item select:focus {
+    border-color: #2271b1;
+    box-shadow: 0 0 0 1px #2271b1;
+    outline: none;
+}
+
+/* Actions */
+.lwuc-actions {
+    margin: 15px 0;
+}
+
+.lwuc-actions .button {
+    margin-right: 10px;
+}
+
+/* Table */
+.lwuc-table-container {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.lwuc-table-container table {
+    margin: 0;
+    border: none;
+}
+
+.lwuc-table-container th {
+    background: #f6f7f7;
+    font-weight: 600;
+    color: #1d2327;
+    border-bottom: 1px solid #ccd0d4;
+}
+
+.lwuc-table-container td {
+    border-bottom: 1px solid #f0f0f1;
+    vertical-align: middle;
+}
+
+.lwuc-table-container tr:hover {
+    background: #f6f7f7;
+}
+
+/* Source badges */
+.lwuc-source {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.lwuc-source-frontend {
+    background: #d1ecf1;
+    color: #0c5460;
+}
+
+.lwuc-source-admin {
+    background: #d4edda;
+    color: #155724;
+}
+
+.lwuc-source-ajax {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.lwuc-source-rest {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.lwuc-source-cli {
+    background: #e2e3e5;
+    color: #383d41;
+}
+
+.lwuc-source-unknown {
+    background: #f1f3f4;
+    color: #5f6368;
+}
+
+/* Pagination */
+.lwuc-pagination {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.lwuc-pagination .tablenav-pages {
+    display: inline-block;
+    margin: 0;
+}
+
+.lwuc-pagination .displaying-num {
+    margin-right: 15px;
+    color: #646970;
+}
+
+.lwuc-pagination .paging-input {
+    margin: 0 10px;
+}
+
+.lwuc-pagination .current-page {
+    width: 50px;
+    text-align: center;
+}
+
+.lwuc-pagination .prev-page,
+.lwuc-pagination .next-page {
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+/* Modal */
+.lwuc-modal {
+    position: fixed;
+    z-index: 100000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lwuc-modal-content {
+    background-color: #fff;
+    border-radius: 4px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 80%;
+    max-height: 80%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.lwuc-modal-large {
+    max-width: 90%;
+    max-height: 90%;
+    width: 800px;
+}
+
+.lwuc-modal-header {
+    background: #f6f7f7;
+    border-bottom: 1px solid #ccd0d4;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.lwuc-modal-header h3 {
+    margin: 0;
+    font-size: 16px;
+    color: #1d2327;
+}
+
+.lwuc-modal-close {
+    font-size: 24px;
+    font-weight: bold;
+    color: #646970;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.lwuc-modal-close:hover {
+    color: #1d2327;
+}
+
+.lwuc-modal-body {
+    padding: 20px;
+    overflow: auto;
+    flex: 1;
+}
+
+.lwuc-modal-body pre {
+    background: #f6f7f7;
+    border: 1px solid #ccd0d4;
+    border-radius: 3px;
+    padding: 15px;
+    margin: 0;
+    font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+    font-size: 12px;
+    line-height: 1.4;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    max-height: 400px;
+    overflow: auto;
+}
+
+/* Detail sections */
+.lwuc-detail-section {
+    margin-bottom: 25px;
+    border-bottom: 1px solid #e1e1e1;
+    padding-bottom: 20px;
+}
+
+.lwuc-detail-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.lwuc-detail-section h4 {
+    margin: 0 0 15px 0;
+    color: #1d2327;
+    font-size: 16px;
+    font-weight: 600;
+    border-bottom: 2px solid #2271b1;
+    padding-bottom: 5px;
+}
+
+.lwuc-detail-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0;
+}
+
+.lwuc-detail-table td {
+    padding: 8px 12px;
+    border-bottom: 1px solid #f0f0f1;
+    vertical-align: top;
+}
+
+.lwuc-detail-table td:first-child {
+    width: 200px;
+    font-weight: 600;
+    color: #1d2327;
+    background: #f6f7f7;
+}
+
+.lwuc-detail-table td:last-child {
+    color: #50575e;
+    word-break: break-word;
+}
+
+.lwuc-backtrace-content {
+    background: #f6f7f7;
+    border: 1px solid #ccd0d4;
+    border-radius: 3px;
+    padding: 15px;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.lwuc-backtrace-item {
+    margin-bottom: 10px;
+    padding: 8px;
+    background: #fff;
+    border: 1px solid #e1e1e1;
+    border-radius: 3px;
+    font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.lwuc-backtrace-item:last-child {
+    margin-bottom: 0;
+}
+
+.lwuc-backtrace-item strong {
+    color: #2271b1;
+    font-weight: 600;
+}
+
+.lwuc-backtrace-item small {
+    color: #646970;
+    font-size: 11px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .lwuc-filter-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .lwuc-filter-item {
+        min-width: auto;
+    }
+    
+    .lwuc-modal-content {
+        max-width: 95%;
+        max-height: 95%;
+    }
+    
+    .lwuc-table-container {
+        overflow-x: auto;
+    }
+}
+
+/* Loading state */
+.lwuc-loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.lwuc-loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #2271b1;
+    border-radius: 50%;
+    animation: lwuc-spin 1s linear infinite;
+}
+
+@keyframes lwuc-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
